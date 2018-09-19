@@ -7,7 +7,7 @@ One important thing is (of course) when the various assignments are due. Below i
   - *Peergrading due*: Tuesday October 9th, 2018.  **At 23:55**.
 * Assignment 2
   - *Posted*: During lecture 8.
-  - *Due*: Tuesday November 6th, 2018. At 23:55.
+  - *Due*: Tuesday November 6th, 2018. **At 23:55**.
   - *Peergrading due*: Tuesday November 13th, 2018. **At 23:55**.
 
 # Assignment 1 & 2
