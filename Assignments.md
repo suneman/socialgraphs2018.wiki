@@ -1,7 +1,7 @@
 This page contains information about the assignments and final project. 
 # Timeline
 One important thing is (of course) when the various assignments are due. Below is an overview
-* Assignment 1
+* [Assignment 1](https://github.com/suneman/socialgraphs2018/blob/master/assignments/Assignment1.ipynb)
   - *Posted*: During lecture 4.
   - *Due*: Tuesday October 2nd, 2018. **At 23:55**.
   - *Peergrading due*: Tuesday October 9th, 2018.  **At 23:55**.
