@@ -4,6 +4,11 @@ Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](ht
 
 The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the *Before week 1* lecture to learn more.
 
+**Assignments**
+
+* [Assignment 1](https://github.com/suneman/socialgraphs2018/blob/master/assignments/Assignment1.ipynb).
+
+
 **Exercises**
 
 * [Week 5: Networks IV, Advanced measures](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/Week5.ipynb). You've done a lot of work retrieving the politician network from wikipedia. Today the goal is to analyze it and learn something about both network science, politics and Wikipedia itself along the way. As always, in case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2018/blob/master/lectures/Week5.ipynb).
@@ -24,7 +29,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - ***Reading***: No serious reading today.
 
 * [Before week 1](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/How_To_Take_This_Class.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file here on [github](http://github.com/suneman/socialgraphs2017/blob/master/lectures/How_To_Take_This_Class.ipynb), but the videos won't display properly 
-
 
 
 
