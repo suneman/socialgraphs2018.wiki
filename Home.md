@@ -12,7 +12,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 **Exercises**
 
 * [Week 6: NLTK I, Getting started with NLTK](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/Week6.ipynb). Ok. So we're changing gears. We've looked at the networks in Wikipedia. Now we'll put together the tools for working with the text. This first week is going to be a walk in the park (still feel bad for making you download all those politician pages) - so we'll just be installing the software, reading the book a bit, and solving some exercises. Easy-peasy. (Plus, if you're behind, today's light load makes it a nice day to catch up on everything else). As always, in case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2018/blob/master/lectures/Week5.ipynb).
-  - ***Reading***: Natural Language Processing with Python, first edition (NLPP1e) Chapter 1, Sections 1.1, 1.2, 1.3. (It's [free online](http://www.nltk.org/book_1ed/)) ***and*** NLPP1e Chapter 2.1 - 2.4. *If you're on Python 3, you'll want to get the second edition of the book.*
+  - ***Reading***: Natural Language Processing with Python, first edition (NLPP1e) Chapter 1, Sections 1.1, 1.2, 1.3. (It's [free online](http://www.nltk.org/book_1ed/)) ***and*** NLPP1e Chapter 2.1 - 2.4. *If you're on Python 3, you'll want to [new edition of the book](http://www.nltk.org/book/), which has updated for Python 3.*
 
 * [Week 5: Networks IV, Advanced measures](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/Week5.ipynb). You've done a lot of work retrieving the politician network from wikipedia. Today the goal is to analyze it and learn something about both network science, politics and Wikipedia itself along the way. As always, in case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2018/blob/master/lectures/Week5.ipynb).
   - ***Reading***: This week, the reading is mostly for reference. It's for you to have a place to go, if you want more detailed information about the topics that I cover in the video lectures. Thus, I recommend you check out Chapter 9 of the network science book. In particular, we'll delve into section 9.4 in the exercises. We will also talk a little bit about degree correlations - you can read about those in Chapter 7.
@@ -32,7 +32,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - ***Reading***: No serious reading today.
 
 * [Before week 1](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/How_To_Take_This_Class.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file here on [github](http://github.com/suneman/socialgraphs2017/blob/master/lectures/How_To_Take_This_Class.ipynb), but the videos won't display properly 
-
 
 
 
