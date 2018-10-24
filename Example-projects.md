@@ -5,5 +5,4 @@ Some examples
 * https://s103619.github.io/02805_project_b/
 * http://henney.dk/socialgraphs.html
 * https://tsandfeld.github.io/IMDb/
-* http://www.student.dtu.dk/~s113221/
 * https://sebakeaaen.github.io/
