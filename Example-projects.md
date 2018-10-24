@@ -1,0 +1,10 @@
+Some examples
+* https://nicolaiporskrog.github.io/
+* https://polakowo.github.io/oscarobber/
+* https://shawnhouchn.github.io/Social-Graph-Interaction/project/WolfOfMatematiktorvet/
+* http://networksare.life/
+* https://s103619.github.io/02805_project_b/
+* http://henney.dk/socialgraphs.html
+* https://tsandfeld.github.io/IMDb/
+* http://www.student.dtu.dk/~s113221/
+* https://sebakeaaen.github.io/
