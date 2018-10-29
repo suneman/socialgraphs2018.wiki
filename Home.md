@@ -11,6 +11,10 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
+* [Week 8: NLTK III, Putting it all together with Twitter](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/Week8.ipynb). We continue to get get real with both language and text. But this time, we apply all of our knowledge to a brand-spanking new Twitter dataset. It's going to be fun! (Also, if you'd like, we actually show you how to download your own Twitter data, something that might be useful when you work on your project assignment).
+  - ***Reading (repeat)***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics 
+and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
+
 * [Week 7: NLTK II, A mixed bag of useful tricks](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/Week7.ipynb). Now, let's get real and work with some language/text. I'm taking you through the dreaded chapter 3 of NLPP1e, talking about TF-IDF as a way to summarize what is important about a document, and we'll be getting into sentiment. 
   - ***Reading I***: NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in depth with everything here - the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc.
   - ***Reading II***: Check out [the wikipedia page for TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
@@ -39,6 +43,5 @@ and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.00
   - ***Reading***: No serious reading today.
 
 * [Before week 1](http://nbviewer.ipython.org/github/suneman/socialgraphs2018/blob/master/lectures/How_To_Take_This_Class.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file here on [github](http://github.com/suneman/socialgraphs2017/blob/master/lectures/How_To_Take_This_Class.ipynb), but the videos won't display properly 
-
 
 
