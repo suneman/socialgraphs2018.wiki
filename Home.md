@@ -7,6 +7,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 **Assignments**
 
 * [Assignment 1](https://github.com/suneman/socialgraphs2018/blob/master/assignments/Assignment1.ipynb).
+* [Assignment 2](https://github.com/suneman/socialgraphs2018/blob/master/assignments/Assignment2.ipynb).
 
 
 **Exercises**
