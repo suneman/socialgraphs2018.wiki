@@ -23,7 +23,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 _We will be grading your .ipynb file, it should be uploaded via [http://peergrade.io/](http://peergrade.io/)_
 
-* Assignments should be handed in in groups; see https://github.com/suneman/socialgraphs2017/wiki/Groups for details.
+* Assignments should be handed in in groups; see https://github.com/suneman/socialgraphs2018/wiki/Groups for details.
 * For the delivery:
 
 > give the file any name, e.g. `Assignment1.ipynb` (it will be anonymized by the system anyway)
