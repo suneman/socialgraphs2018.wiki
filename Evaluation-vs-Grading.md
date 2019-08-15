@@ -1,6 +1,6 @@
 I'd like to make two central points below
 
-### 1) The peer grading scores your work received does not influence your grade
+### 1) The peer grading scores your work received do not influence your grade
 
 I strongly believe that you should be solving complex problems. Problems that have *many* correct solutions, just like in the real world. This means problems that you can't pose as multiple choice assignments, you can't get a computer to grade this kind of work (yet - maybe with deep learning, but that's another story).
 
